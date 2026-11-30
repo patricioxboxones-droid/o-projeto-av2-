@@ -117,7 +117,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:var(--
 
 <script>
 // Depois de publicar o backend, troque pela URL real da API, sem barra no final.
-const API_URL = ["localhost","127.0.0.1"].includes(location.hostname) ? "http://localhost:3000" : "https://SUA-API.vercel.app";
+const API_URL = ["localhost","127.0.0.1"].includes(location.hostname) ? "http://localhost:3000" : "https://URL-DO-SEU-BACKEND.vercel.app";
 
 const $ = (id) => document.getElementById(id);
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
