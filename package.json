@@ -1,0 +1,14 @@
+{
+  "name": "av2-uninassau-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Backend serverless (Vercel) com Supabase Auth",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "dotenv": "^16.4.5"
+  }
+}
